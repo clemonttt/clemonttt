@@ -3,6 +3,7 @@
 <div align="center">
 
 <img width="26" height="21" alt="equy07" src="https://github.com/user-attachments/assets/0d15f4dc-3da4-4c18-a24b-97cf28ff4edd" /> 
+
 ### $\color{#dbb242}{\text{ֺּׅhuge pokefan}}$ 
 
 
