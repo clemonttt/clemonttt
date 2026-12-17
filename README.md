@@ -1,3 +1,5 @@
-<div align="center">
-<img width="400" height="350" alt="pokemon-clemont" src="https://github.com/user-attachments/assets/9cabefaf-77e0-4bfe-9236-b73624d5da63" />
+<div align="left">
+<img width="350" height="400" alt="Clemont" src="https://github.com/user-attachments/assets/35896b79-937e-475c-97ac-39e5c1a6ff44" />
+
+
 
