@@ -4,3 +4,6 @@
 
 ### $\color{#dbb242}{\text{ֺּׅhuge pokefan}}$
 
+<img width="15" height="15" alt="986CCBFA-AF7E-43D4-86CC-DC634235FB99" src="https://github.com/user-attachments/assets/fc6a16ea-6bf0-4a47-a1db-4aa63db03981" />
+
+
