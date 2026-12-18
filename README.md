@@ -5,9 +5,7 @@
 
 <div align="right">
 
-<img width="400" height="400" alt="Clemont" src="https://github.com/user-attachments/assets/3e53b270-0b00-4419-929a-18e2635d4af9" />
-<div align="left">
-
+<img width="450" height="400" alt="Clemont" src="https://github.com/user-attachments/assets/eb4636da-63b0-4e37-bf87-de2dfbb78134" />
 
 
 
